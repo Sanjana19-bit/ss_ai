@@ -7,6 +7,8 @@
 </p>
 
 ## Main app
+> Current code is organized under `src/app`, `src/features`, and `src/server`.
+> The architecture diagram and folder tree below describe the intended future structure of the project.
 The main app now lives at the repository root with Next.js routes under `src/app` and feature/server code under `src/features` and `src/server`.
 
 Run the app from the repository root:
@@ -27,7 +29,6 @@ npm run lint
 - `src/features/` - UI feature modules.
 - `src/server/` - server-side screenshot pipeline and API runtime.
 - `public/` - static assets.
-- `storage/` - local app storage.
 - `mobile/` - [ soon ] mobile placeholder, retained for reference.
 
 ## Current foundation
@@ -202,8 +203,8 @@ Worker Picks Job
 ```
 
 
-#### Structure 
-> Will improve/Change in future
+#### Planned Architecture
+> The structure below represents the planned architecture and may differ from the current repository layout.
 ```
 ai-screenshot-agent
 │
